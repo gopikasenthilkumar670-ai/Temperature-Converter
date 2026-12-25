@@ -33,7 +33,7 @@ gcc temperature_converter.c -o converter
 ## Conclusion
 This project helps beginners understand basic C programming concepts through a simple temperature conversion application.
 
-## Author
-Gopika S
-Kalaivani S
-Kanishalaya S
+## Authors
+- Gopika S
+- Kalaivani S
+- Kanishalaya S
